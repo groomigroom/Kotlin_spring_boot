@@ -1,7 +1,0 @@
-toByte()
-toShort()
-toInt()
-toLong()
-toFloat()
-toDouble()
-toChar()
