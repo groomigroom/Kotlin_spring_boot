@@ -1,1 +1,6 @@
+fun main() {
+  var a = 1234
+  var b = 1234L
 
+  var c = 12.45 //Double 형
+}
