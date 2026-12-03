@@ -3,4 +3,6 @@ fun main() {
   var b = 1234L
 
   var c = 12.45 //Double 형
+  var g = true
+  var h = 'c'
 }
