@@ -6,3 +6,6 @@ fun main() {
   var g = true
   var h = 'c'
 }
+fun add (a: Int, b: Int, c: Int): Int {
+  
+}
