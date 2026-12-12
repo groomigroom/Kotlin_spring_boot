@@ -1,6 +1,6 @@
 # Kotlin_spring_boot
 
-* https://www.youtube.com/watch?v=eMfQycxjAsg&list=PLQdnHjXZyYadiw5aV3p6DwUdXV2bZuhlN&index=4
-* 2분 54초까지 봄 타입추론 파일로 하고 있음.
+* https://www.youtube.com/watch?v=gJJVLju4XS0&list=PLQdnHjXZyYadiw5aV3p6DwUdXV2bZuhlN&index=5
+* 조건문과 비교연산자부터 보기
 
 * https://play.kotlinlang.org/
