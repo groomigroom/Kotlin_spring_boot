@@ -14,5 +14,6 @@ fun doWhen(a : Any) {
         "groomi" -> println("groomi is")
         is Long -> println("Long type")
         !is String -> println("not String")
+        else -> println("no no")
     }
 }
