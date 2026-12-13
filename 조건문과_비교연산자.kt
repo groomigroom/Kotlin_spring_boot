@@ -6,6 +6,12 @@ fun main() {
     } else {
         println("안 크다")
     }
+    
+    doWhen(1)
+    doWhen("groomi")
+    doWhen(12L)
+    doWhen(3.141459)
+    doWhen("kotlin")
 }
 
 fun doWhen(a : Any) {
