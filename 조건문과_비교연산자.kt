@@ -12,6 +12,12 @@ fun main() {
     doWhen(12L)
     doWhen(3.141459)
     doWhen("kotlin")
+    
+    doWhen2(1)
+    doWhen2("groomi")
+    doWhen2(12L)
+    doWhen2(3.141459)
+    doWhen2("kotlin")
 }
 
 fun doWhen(a : Any) {
@@ -32,4 +38,6 @@ fun doWhen2(a : Any) {
         !is String -> "not String"
         else -> "no no"
     }
+    
+    println(result)
 }
