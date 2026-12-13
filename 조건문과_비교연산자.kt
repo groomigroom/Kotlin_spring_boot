@@ -23,3 +23,13 @@ fun doWhen(a : Any) {
         else -> println("no no")
     }
 }
+
+fun doWhen2(a : Any) {
+    var result = when(a) {
+        1 -> "int 1"
+        "groomi" -> "groomi is"
+        is Long -> "Long type"
+        !is String -> "not String"
+        else -> "no no"
+    }
+}
