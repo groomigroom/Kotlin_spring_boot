@@ -19,5 +19,9 @@ fun main() {
     for (i in 9 downTo 0) {
         println(i)
     }
+    println()
+    for (i in 'a'..'e') {
+        println(i)
+    }
         
 }
