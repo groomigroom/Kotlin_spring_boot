@@ -7,4 +7,8 @@ fun main() {
     while (a < 5) {
         println(a++)
     }
+    println()
+    for (i in 0..9) {
+        println(i)
+    }
 }
