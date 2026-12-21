@@ -1,6 +1,6 @@
 
 fun main() {
-    println("Hello, world!!!")
+    var a = Person
 }
 
 class Person (var name:String, val birthYear:Int) {
