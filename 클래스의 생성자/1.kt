@@ -13,5 +13,7 @@ class Person (var name:String, val birthYear:Int) {
         println("${this.birthYear}년생, ${this.name}입니다.")
     }
     
-    constructor(name:String) : this(name, 1997)
+    constructor(name:String) : this(name, 1997) {
+        println("보조 생성자 사용됨")
+    }
 }
